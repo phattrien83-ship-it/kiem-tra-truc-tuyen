@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI SMART TEST – CKI TOÁN 7</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#17243a;--muted:#64748b;--line:#dce4ef;--primary:#2457d6;--soft:#eaf0ff;--good:#16834b;--bad:#c43d48;--warn:#a76508}
+[data-theme=dark]{--bg:#101827;--card:#192538;--ink:#edf3ff;--muted:#a8b5ca;--line:#33445e;--primary:#82a5ff;--soft:#26385c;--good:#54d394;--bad:#ff7c85;--warn:#ffc66d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(115deg,#173a8a,#3269dc);color:white;padding:22px max(18px,calc((100% - 1180px)/2))}
+header .eyebrow{opacity:.82;font-size:.85rem;letter-spacing:.08em}header h1{margin:5px 0;font-size:clamp(1.35rem,3vw,2rem)}header p{margin:0;opacity:.9}
+main{max-width:1180px;margin:24px auto;padding:0 16px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:18px;box-shadow:0 5px 20px #14213b0b}
+h2{font-size:1.2rem;margin:0 0 14px}h3{font-size:1.04rem;margin:0 0 10px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:650;margin-bottom:5px}input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit}
+button{border:0;border-radius:10px;padding:11px 16px;background:var(--primary);color:white;font:650  .95rem system-ui;cursor:pointer}button.secondary{background:var(--soft);color:var(--ink)}button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}button:disabled{opacity:.45;cursor:not-allowed}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.pill{display:inline-block;background:var(--soft);color:var(--primary);padding:4px 10px;border-radius:99px;font-size:.82rem;font-weight:700}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.progress{height:9px;background:var(--line);border-radius:9px;overflow:hidden;margin:12px 0}.progress>div{height:100%;background:var(--primary);width:0}
+.exam-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:18px}.question{border:1px solid var(--line);border-radius:13px;padding:18px;margin:12px 0}.qhead{display:flex;justify-content:space-between;gap:10px;align-items:start}.qtext{font-weight:650;margin:10px 0 14px}.option{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:8px 0;cursor:pointer}.option input{width:auto;margin-top:5px}.option:has(input:checked){border-color:var(--primary);background:var(--soft)}
+.navgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.navgrid button{padding:8px 0;background:var(--bg);color:var(--ink);border:1px solid var(--line)}.navgrid button.done{background:#dff5e9;color:#126b3e;border-color:#a8dfc0}.navgrid button.flag{outline:2px solid #e5a12a}.navgrid button.current{background:var(--primary);color:white}
+.timer{font-size:1.25rem;font-weight:800;font-variant-numeric:tabular-nums}.notice{border-left:4px solid var(--warn);background:var(--soft);padding:12px 14px;border-radius:8px;margin:12px 0}.hidden{display:none!important}.diagram{max-width:100%;height:auto;display:block;margin:14px auto;border:1px solid var(--line);border-radius:10px;background:white;padding:8px}
+.resultstat{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{background:var(--bg);padding:14px;border-radius:12px}.stat strong{display:block;font-size:1.5rem}
+footer{text-align:center;color:var(--muted);padding:18px;font-size:.88rem}
+@media(max-width:760px){.grid,.exam-layout{grid-template-columns:1fr}.resultstat{grid-template-columns:repeat(2,1fr)}main{margin:14px auto}.card{padding:16px}.sidebar{order:-1}}
+@media print{header,.no-print,.sidebar{display:none!important}body{background:white;color:black}.card{box-shadow:none;border:0}}
+</style></head>
+<body>
+<header><div class="eyebrow">TRƯỜNG THCS VÀ THPT VĨNH HƯNG · TỔ TOÁN – TIN</div><h1>WEBSITE KIỂM TRA THÔNG MINH</h1><p>AI SMART TEST – CKI TOÁN 7 · Năm học 2026–2027</p></header>
+<main>
+<section id="start" class="card">
+<span class="pill">Ôn tập cuối kì I</span><h2 style="margin-top:12px">ĐỀ CƯƠNG ÔN TẬP CUỐI KÌ I TOÁN 7</h2>
+<p class="muted">Tài liệu nguồn gồm 30 câu trắc nghiệm, 4 nhóm đúng/sai và 9 câu tự luận. Giáo viên cần xác nhận đáp án, thang điểm và thời gian trước khi dùng ở chế độ kiểm tra chính thức.</p>
+<div class="grid">
+<div><label for="student">Họ và tên học sinh</label><input id="student" placeholder="Nhập họ và tên"></div>
+<div><label for="className">Lớp</label><input id="className" placeholder="Ví dụ: 7A1"></div>
+<div><label for="mode">Chế độ</label><select id="mode"><option value="practice">Ôn luyện</option><option value="exam">Kiểm tra</option></select></div>
+<div><label for="duration">Thời gian (phút)</label><input id="duration" type="number" min="1" value="60"></div>
+</div>
+<div class="notice"><b>Lưu ý về dữ liệu gốc:</b> Tài liệu không kèm đáp án, thang điểm hoặc thời gian. Câu I.2 và I.13 có ký hiệu tập hợp/phương án bị mờ trong bản PDF. Một số câu tự luận yêu cầu hình vẽ không hiển thị đầy đủ trong bản trích xuất. Các nội dung này được giữ nguyên ở mức đọc được và cần giáo viên đối chiếu bản gốc.</div>
+<div class="actions"><button id="begin">BẮT ĐẦU</button><button class="secondary" id="teacherOpen">KHU VỰC GIÁO VIÊN</button><button class="ghost" id="theme">Đổi sáng/tối</button></div>
+</section>
+
+<section id="teacher" class="card hidden">
+<div class="topbar"><h2>Khu vực giáo viên – Cấu hình bài làm</h2><button class="ghost" id="teacherClose">Đóng</button></div>
+<p class="muted">Nhập đáp án theo mã câu. Trắc nghiệm: A/B/C/D; đúng-sai: Đ/S theo thứ tự a,b,c,d. Chỉ các câu có đáp án được xác nhận mới được chấm tự động. Câu tự luận mặc định chờ giáo viên chấm.</p>
+<label for="keys">Đáp án đã được giáo viên xác nhận (JSON)</label>
+<textarea id="keys" rows="8" spellcheck="false" placeholder='{"I1":"B","I3":"C","II1":"Đ,S,S,Đ"}'></textarea>
+<div class="grid" style="margin-top:12px">
+<div><label for="points">Điểm mỗi câu trắc nghiệm (mặc định)</label><input id="points" type="number" min="0" step="0.1" value="0.25"></div>
+<div><label for="teacherDuration">Thời gian mặc định (phút)</label><input id="teacherDuration" type="number" min="1" value="60"></div>
+</div>
+<div class="actions"><button id="saveConfig">Lưu cấu hình</button><button class="secondary" id="exportHistory">Xuất lịch sử CSV</button><button class="secondary" id="clearHistory">Xóa lịch sử trên thiết bị</button></div>
+<p class="muted">Lưu ý bảo mật: LocalStorage chỉ lưu trên trình duyệt/thiết bị hiện tại. Đây không phải hệ thống thi có máy chủ; học sinh có thể xem hoặc sửa dữ liệu trên thiết bị. Không dùng làm môi trường chống gian lận hoặc lưu trữ hồ sơ chính thức.</p>
+</section>
+
+<section id="exam" class="hidden">
+<div class="card topbar">
+<div><div class="muted" id="studentLine"></div><b id="modeLine">Chế độ ôn luyện</b></div>
+<div style="text-align:right"><div class="muted">Thời gian còn lại</div><div class="timer" id="timer">60:00</div></div>
+</div>
+<div class="card"><div class="topbar"><b id="countLine">Câu 1</b><span class="muted" id="progressText">0% hoàn thành</span></div><div class="progress"><div id="progressBar"></div></div>
+<div class="exam-layout"><div><div id="questionArea"></div><div class="actions no-print"><button class="secondary" id="prev">← Câu trước</button><button class="secondary" id="flag">Đánh dấu xem lại</button><button id="next">Câu tiếp theo →</button><button class="ghost" id="submit">NỘP BÀI</button></div></div>
+<aside class="sidebar"><h3>Điều hướng câu hỏi</h3><div id="nav" class="navgrid"></div><p class="muted" style="font-size:.84rem">Xanh: đã trả lời · Viền vàng: xem lại</p></aside></div></div>
+</section>
+
+<section id="result" class="card hidden">
+<h2>Kết quả bài làm</h2><p id="resultIdentity" class="muted"></p><div class="resultstat">
+<div class="stat"><span class="muted">Điểm tự động</span><strong id="score">—</strong></div><div class="stat"><span class="muted">Đúng</span><strong id="correct">0</strong></div><div class="stat"><span class="muted">Sai</span><strong id="wrong">0</strong></div><div class="stat"><span class="muted">Chưa trả lời</span><strong id="blank">0</strong></div></div>
+<p id="pending" class="notice"></p><div class="actions no-print"><button id="print">In kết quả</button><button class="secondary" id="csv">Tải kết quả CSV</button><button class="secondary" id="retry">Làm lại</button><button class="ghost" id="home">Về trang đầu</button></div>
+<div id="review"></div></section>
+</main><footer>AI SMART TEST – CKI TOÁN 7 · Dữ liệu bài làm lưu cục bộ trên thiết bị.</footer>
+<script>
+const mc = [
+["I1","Số đối của số hữu tỉ −1/3 là:",["−1/3","1/3","−3","3"],"B"],
+["I2","Trong các cách viết dưới đây, cách viết nào đúng? (Ký hiệu tập hợp trong bản PDF bị mờ, cần đối chiếu bản gốc.)",["Phương án A – ký hiệu không đọc rõ","Phương án B – ký hiệu không đọc rõ","Phương án C – ký hiệu không đọc rõ","Phương án D – ký hiệu không đọc rõ"],null],
+["I3","Giá trị tuyệt đối của −7,5 là:",["−7,5","0","7,5","7"],"C"],
+["I4","Số đối của số hữu tỉ (−5/7) là:",["−5/7","5/7","7/5","−7/5"],"B"],
+["I5","Trong các số sau, số nào có căn bậc hai số học?",["−2","−9","49","−16"],"C"],
+["I6","Khẳng định nào sau đây đúng?",["Mọi số hữu tỉ đều là số nguyên.","Số 0 không phải là số hữu tỉ.","Số hữu tỉ chỉ có số dương.","Mọi số nguyên đều là số hữu tỉ."],"D"],
+["I7","Qua một điểm nằm ngoài một đường thẳng, có bao nhiêu đường thẳng song song với đường thẳng đó?",["Có hai.","Có vô số.","Không có.","Chỉ có một."],"D"],
+["I8","Định lí thường được phát biểu dưới dạng:",["Vì… nên.","Thì… là.","Do… nên.","Nếu… thì."],"D"],
+["I9","Trong định lí “Nếu hai góc đối đỉnh thì hai góc đó bằng nhau”, phần giả thiết là:",["Hai góc bằng nhau.","Hai góc đối đỉnh.","Hai góc kề nhau.","Hai góc phụ nhau."],"B"],
+["I10","Căn bậc hai số học của số a không âm được kí hiệu là:",["a","√a","a²","±√a"],"B"],
+["I11","Khảo sát sở thích đọc sách của toàn thể học sinh trường THCS, cách chọn mẫu nào đảm bảo tính đại diện nhất?",["Phỏng vấn tất cả học sinh lớp 7A.","Phỏng vấn thành viên CLB Văn học.","Chọn ngẫu nhiên ở mỗi lớp 10 học sinh.","Phỏng vấn học sinh nữ khối 8."],"C"],
+["I12","Cho △ABC = △MNP. Biết góc A = 60°, góc N = 75°. Số đo góc C là:",["55°","30°","45°","75°"],"C"],
+["I13","Tập hợp các số thực được kí hiệu là: (Các kí hiệu phương án trong PDF hiển thị không rõ.)",["Phương án A – ký hiệu không đọc rõ","Phương án B – ký hiệu không đọc rõ","Phương án C – ký hiệu không đọc rõ","Phương án D – ký hiệu không đọc rõ"],null],
+["I14","Biểu đồ quạt tròn biểu diễn sở thích của 40 học sinh; môn Toán chiếm 25%. Số học sinh yêu thích môn Toán là:",["10 học sinh","15 học sinh","20 học sinh","25 học sinh"],"A"],
+["I15","Giá trị của biểu thức √25 + √1,44 bằng:",["6,2","5,12","6,44","17"],"A"],
+["I16","Tính √20 và làm tròn kết quả với độ chính xác 0,05:",["4,8","4,4","4","4,5"],"D"],
+["I17","Theo biểu đồ tỉ lệ các loại sách trong thư viện: sách giáo khoa 40%, sách truyện 30%, sách tham khảo 20%, sách khác 10%. Loại sách chiếm tỉ lệ nhiều nhất là:",["Sách giáo khoa","Sách tham khảo","Sách truyện","Sách khác"],"A"],
+["I18","Cho hình vẽ, biết a // b; một góc tại giao điểm đường c với a bằng 60°. Góc x ở vị trí tương ứng như hình trang 2 là:",["90°","30°","120°","60°"],"D"],
+["I19","Số nào có căn bậc hai số học gần bằng 4,5 nhất?",["16","18","20","25"],"C"],
+["I20","Số nào sau đây là số vô tỉ?",["√16","√5","0,(3)","−3/7"],"B"],
+["I21","Cho a // b, biết một góc so le trong bằng 115°. Góc so le trong còn lại bằng:",["65°","115°","25°","90°"],"B"],
+["I22","Hai đường thẳng a và b song song. Một góc đồng vị bằng 65°. Góc đồng vị còn lại bằng:",["25°","65°","115°","180°"],"B"],
+["I23","Điểm A nằm ngoài đường thẳng d. Số đường thẳng đi qua A và song song với d là:",["0","1","2","3"],"B"],
+["I24","Số nào sau đây không phải là số hữu tỉ?",["3/4","−7","0","√3"],"D"],
+["I25","Giá trị gần đúng của √7 (làm tròn đến hàng phần trăm) là:",["2,45","2,65","2,75","3,14"],"B"],
+["I26","Số nào sau đây là số thập phân hữu hạn?",["0,333...","1,25","0,121221222...","2,555..."],"B"],
+["I27","Viết tích 2⁴ · 2² dưới dạng lũy thừa là:",["2¹²","4⁷","2⁶","2⁴"],"C"],
+["I28","Lớp 7A có 40 học sinh; 25 học sinh chọn môn Toán. Kết luận nào hợp lí?",["Tất cả học sinh lớp 7A đều thích Toán.","Có 25 học sinh lớp 7A thích Toán.","Không có học sinh nào thích môn khác.","Toán được tất cả học sinh toàn trường yêu thích nhất."],"B"],
+["I29","Tam giác ABC cân tại A, góc A = 40°. Số đo mỗi góc ở đáy là:",["60°","65°","70°","80°"],"C"],
+["I30","Câu nào sau đây là một định lí?",["Hai góc bằng nhau thì đối đỉnh.","Hai góc đối đỉnh thì bằng nhau.","Hai góc kề nhau thì bù nhau.","Hai góc có chung đỉnh thì đối đỉnh."],"B"]
+];
+const tf = [
+["II1","Xét các khẳng định sau:",["Số 4/9 là số hữu tỉ.","Số 1/3 lớn hơn số 2/3.","|−5,5| = 5,5.","√27 ≈ 5,1 (làm tròn đến hàng phần mười)."]],
+["II2","Cho các số thực: −5/6; 4/3; 0,(3); √72.",["Số −5/6 không thuộc tập hợp số hữu tỉ.","Trên trục số, điểm biểu diễn số 3/4 nằm sau gốc O.","Số 0,(3) là số thập phân vô hạn tuần hoàn với chu kì 3.","Giá trị √72 làm tròn đến chữ số thập phân thứ nhất là 8,4."]],
+["II3","Xét các khẳng định sau:",["Hai góc có tổng số đo bằng 90° là hai góc kề bù.","Góc xOy = 80°, Oz là tia phân giác; khi đó góc xOz = 40°.","M thuộc đường trung trực của AB thì MA = MB.","Tam giác có hai góc lần lượt 60° và 70° thì góc còn lại bằng 50°."]],
+["II4","Cho △ABC cân tại A (AB = AC), M là trung điểm BC; AM là tia phân giác góc BAC và là đường cao của tam giác.",["∠AMB và ∠AMC là hai góc đối đỉnh.","Vì AM là tia phân giác nên ∠BAM = ∠CAM = 2∠BAC.","AM vuông góc BC tại trung điểm M nên AM là đường trung trực BC.","Nếu góc A = 50° thì góc B = góc C = 130°."]]
+];
+const essays = [
+["III1","Biểu đồ đoạn thẳng số học sinh đạt giải HSG Toán của trường qua các năm: 2021: 40; 2022: 48; 2023: 45; 2024: 60; 2025: 72. Năm nào trường có nhiều học sinh đạt giải nhất? Năm 2023 có bao nhiêu học sinh đạt giải?"],
+["III2a","Thực hiện phép tính: A = 2/3 − 1/3 · (−3/2)²."],
+["III2b","Thực hiện phép tính: B = 1/12 · (−5/4)² + 11/12 · (−5/4) + (−1/2)²."],
+["III2c","Thực hiện phép tính: C = 5/9 · (−7/13) + 5/9 · (−6/13) + 1 4/9."],
+["III2d","Thực hiện phép tính: D = 3/10 · (−4/5) + 7/10 · (−4/5) + (−4/5)."],
+["III3","a) Cho △DEF có góc D = 60°, E = 70°. Tính góc F. b) Cho tam giác ABC có góc B = góc C = 65°. Hỏi ABC là tam giác gì? Vì sao?"],
+["III4","Bài toán thực tế: Chú Hùng gửi tiết kiệm 120 triệu đồng với lãi suất 5%/năm. Sau đúng 1 năm, chú rút cả gốc lẫn lãi và dùng 1/3 số tiền thu được để nhập hàng. Tính số tiền còn lại. b) Anh Tuấn bỏ 50 triệu đồng nhập hàng, lãi 20% vốn; dùng toàn bộ vốn và lãi mua xe máy giá 56 triệu đồng. Hỏi còn lại bao nhiêu tiền?"],
+["III5","Biểu đồ quạt tròn khảo sát môn thể thao yêu thích của 200 học sinh khối 7: Bóng đá 35%, Cầu lông 25%, Bơi lội 20%, Bóng rổ 12%, Cờ vua 8%. Môn nào được yêu thích nhất? Môn đó chiếm bao nhiêu phần trăm?"],
+["III6","Cho hình bên, có EF = HG, EG = HF. Chứng minh △EFH = △HGE. (Giáo viên cần cung cấp/đối chiếu hình gốc trước khi giao bài.)"],
+["III7","Cho hình vẽ, biết a // b. a) Nếu góc A₁ = 60° thì tính góc B₂. b) Nếu góc B₂ = 50° thì tính góc A₁."],
+["III8","Cho △MNP vuông tại M. Trên tia đối của tia MP lấy điểm E sao cho ME = MP. Chứng minh △NPE cân tại N."],
+["III9","Cho tam giác ABC vuông tại A. Trên cạnh BC lấy điểm E sao cho AB = BE. Tia phân giác góc B cắt AC tại D. Chứng minh △ABD = △EBD."]
+];
+const all = [...mc.map(x=>({id:x[0],type:"mc",text:x[1],opts:x[2]})),...tf.map(x=>({id:x[0],type:"tf",text:x[1],items:x[2]})),...essays.map(x=>({id:x[0],type:"essay",text:x[1]}))];
+let answers={},flags=new Set(),idx=0,remaining=3600,timerId=null,student="",klass="",mode="practice",submitted=false,config={keys:{},points:.25,duration:60},startedAt=0;
+const $=id=>document.getElementById(id);
+function loadConfig(){try{config={...config,...JSON.parse(localStorage.getItem("ast_config")||"{}")};}catch{} $("keys").value=JSON.stringify(config.keys||{},null,2);$("points").value=config.points??.25;$("teacherDuration").value=config.duration??60;$("duration").value=config.duration??60;}
+function saveState(){localStorage.setItem("ast_current",JSON.stringify({answers,flags:[...flags],idx,remaining,student,klass,mode,startedAt}));}
+function restore(){try{let s=JSON.parse(localStorage.getItem("ast_current")||"null");if(s&&!s.submitted){answers=s.answers||{};flags=new Set(s.flags||[]);idx=s.idx||0;remaining=s.remaining||3600;student=s.student||"";klass=s.klass||"";mode=s.mode||"practice";startedAt=s.startedAt||Date.now();$("student").value=student;$("className").value=klass;$("mode").value=mode;$("duration").value=Math.ceil(remaining/60);return true;}}catch{}return false;}
+function answered(q){let v=answers[q.id];if(q.type==="mc")return !!v;if(q.type==="tf")return Array.isArray(v)&&v.some(Boolean);return !!(v&&v.trim());}
+function render(){let q=all[idx];$("countLine").textContent=`${idx+1}/${all.length} · ${q.id}`;$("progressText").textContent=`${Math.round(all.filter(answered).length/all.length*100)}% hoàn thành`;$("progressBar").style.width=(all.filter(answered).length/all.length*100)+"%";
+let out=`<div class="question"><div class="qhead"><span class="pill">${q.type==="mc"?"Trắc nghiệm":q.type==="tf"?"Đúng / Sai":"Tự luận"}</span><span class="muted">${q.id}</span></div><div class="qtext">${q.text}</div>`;
+if(q.type==="mc"){out+=q.opts.map((o,i)=>`<label class="option"><input type="radio" name="choice" value="${"ABCD"[i]}" ${answers[q.id]==="ABCD"[i]?"checked":""}> <b>${"ABCD"[i]}.</b> ${o}</label>`).join("");}
+if(q.type==="tf"){out+=`<div class="muted">Chọn Đúng hoặc Sai cho từng ý.</div>`+q.items.map((it,i)=>`<div class="question"><b>${"abcd"[i]})</b> ${it}<div class="actions"><label class="option"><input type="radio" name="${q.id}_${i}" value="Đ" ${answers[q.id]?.[i]==="Đ"?"checked":""}> Đúng</label><label class="option"><input type="radio" name="${q.id}_${i}" value="S" ${answers[q.id]?.[i]==="S"?"checked":""}> Sai</label></div></div>`).join("");}
+if(q.type==="essay")out+=`<label for="essayAnswer">Bài làm của học sinh</label><textarea id="essayAnswer" rows="8" placeholder="Trình bày lời giải tại đây...">${answers[q.id]||""}</textarea>`;
+out+="</div>";$("questionArea").innerHTML=out;
+if(q.type==="mc")document.querySelectorAll('[name=choice]').forEach(el=>el.addEventListener("change",()=>{answers[q.id]=el.value;saveState();renderNav();updateProgress();}));
+if(q.type==="tf")q.items.forEach((_,i)=>document.querySelectorAll(`[name="${q.id}_${i}"]`).forEach(el=>el.addEventListener("change",()=>{answers[q.id]=answers[q.id]||[];answers[q.id][i]=el.value;saveState();renderNav();updateProgress();})));
+if(q.type==="essay")$("essayAnswer").addEventListener("input",e=>{answers[q.id]=e.target.value;saveState();renderNav();updateProgress();});
+$("prev").disabled=idx===0;$("next").disabled=idx===all.length-1;$("flag").textContent=flags.has(q.id)?"Bỏ đánh dấu":"Đánh dấu xem lại";renderNav();}
+function updateProgress(){$("progressText").textContent=`${Math.round(all.filter(answered).length/all.length*100)}% hoàn thành`;$("progressBar").style.width=(all.filter(answered).length/all.length*100)+"%";$("countLine").textContent=`${idx+1}/${all.length} · ${all[idx].id}`;}
+function renderNav(){$("nav").innerHTML=all.map((q,i)=>`<button class="${i===idx?"current ":""}${answered(q)?"done ":""}${flags.has(q.id)?"flag":""}" data-i="${i}" title="${q.id}">${i+1}</button>`).join("");$("nav").querySelectorAll("button").forEach(b=>b.onclick=()=>{idx=+b.dataset.i;render();saveState();});}
+function start(){student=$("student").value.trim();klass=$("className").value.trim();if(!student||!klass){alert("Vui lòng nhập họ tên và lớp.");return;}mode=$("mode").value;remaining=Math.max(1,Number($("duration").value)||60)*60;startedAt=Date.now();answers={};flags=new Set();submitted=false;$("start").classList.add("hidden");$("result").classList.add("hidden");$("exam").classList.remove("hidden");$("studentLine").textContent=`${student} · Lớp ${klass}`;$("modeLine").textContent=mode==="practice"?"Chế độ ôn luyện":"Chế độ kiểm tra";idx=0;render();saveState();tick();timerId=setInterval(tick,1000);}
+function tick(){let m=Math.floor(remaining/60),s=remaining%60;$("timer").textContent=`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;if(remaining<=0){clearInterval(timerId);finish(true);return;}remaining--;saveState();}
+function finish(auto=false){if(submitted)return;let blanks=all.filter(q=>!answered(q));if(!auto&&blanks.length&&!confirm(`Còn ${blanks.length} câu chưa trả lời. Bạn vẫn muốn nộp bài?`))return;if(!auto&&!confirm("Xác nhận nộp bài? Sau khi nộp không thể chỉnh sửa."))return;submitted=true;clearInterval(timerId);localStorage.removeItem("ast_current");let keys=config.keys||{},score=0,correct=0,wrong=0,pending=0,review=[];
+all.forEach(q=>{if(q.type==="essay"){if(answered(q))pending++;return;}let key=keys[q.id];if(!key){pending++;return;}let ok=false;if(q.type==="mc")ok=answers[q.id]===String(key).trim().toUpperCase();else{let expected=Array.isArray(key)?key:String(key).split(/[;,]/).map(x=>x.trim());let actual=answers[q.id]||[];ok=q.items.every((_,i)=>actual[i]===expected[i]);}if(ok){correct++;score+=Number(config.points??.25);}else{wrong++;}review.push({id:q.id,ok,expected:key,actual:answers[q.id]});});
+let elapsed=Math.max(0,Math.round((Date.now()-startedAt)/1000));let record={student,klass,mode,score:Number(score.toFixed(2)),correct,wrong,blank:blanks.length,pending,elapsed,date:new Date().toISOString()};let hist=JSON.parse(localStorage.getItem("ast_history")||"[]");hist.push(record);localStorage.setItem("ast_history",JSON.stringify(hist));
+$("exam").classList.add("hidden");$("result").classList.remove("hidden");$("resultIdentity").textContent=`${student} · Lớp ${klass} · ${mode==="practice"?"Ôn luyện":"Kiểm tra"} · ${auto?"Tự động nộp do hết giờ":"Đã nộp bài"} · Thời gian: ${Math.floor(elapsed/60)} phút ${elapsed%60} giây`;$("score").textContent=pending?`${score.toFixed(2)}*`:`${score.toFixed(2)}`;$("correct").textContent=correct;$("wrong").textContent=wrong;$("blank").textContent=blanks.length;$("pending").textContent=`${pending} câu chưa có đáp án được giáo viên xác nhận hoặc cần chấm tự luận. Điểm hiển thị chỉ là điểm tự động tạm tính, không phải điểm chính thức. *Nếu còn câu chờ xử lý, tổng điểm chưa hoàn chỉnh.`;$("review").innerHTML=mode==="practice"?`<h3>Đối chiếu câu đã có đáp án cấu hình</h3><p class="muted">Website chỉ hiển thị trạng thái chấm dựa trên đáp án do giáo viên nhập; không tự suy đoán đáp án.</p>${review.map(r=>`<div class="question">${r.id}: <b style="color:${r.ok?"var(--good)":"var(--bad)"}">${r.ok?"Đúng":"Chưa đúng"}</b></div>`).join("")}`:"";
+window.lastRecord=record;}
+function csvDownload(){let r=window.lastRecord;if(!r)return;let rows=[["Ho ten","Lop","Che do","Diem tu dong","Dung","Sai","Bo trong","Cho xu ly","Thoi gian giay","Ngay"],[r.student,r.klass,r.mode,r.score,r.correct,r.wrong,r.blank,r.pending,r.elapsed,r.date]];let csv="\uFEFF"+rows.map(row=>row.map(v=>'"'+String(v??"").replaceAll('"','""')+'"').join(",")).join("\r\n");download(csv,"ket-qua-toan-7.csv","text/csv;charset=utf-8");}
+function download(data,name,type){let a=document.createElement("a"),url=URL.createObjectURL(new Blob([data],{type}));a.href=url;a.download=name;a.click();URL.revokeObjectURL(url);}
+$("begin").onclick=start;$("teacherOpen").onclick=()=>$("teacher").classList.remove("hidden");$("teacherClose").onclick=()=>$("teacher").classList.add("hidden");$("prev").onclick=()=>{idx--;render();saveState();};$("next").onclick=()=>{idx++;render();saveState();};$("flag").onclick=()=>{let id=all[idx].id;flags.has(id)?flags.delete(id):flags.add(id);renderNav();$("flag").textContent=flags.has(id)?"Bỏ đánh dấu":"Đánh dấu xem lại";saveState();};$("submit").onclick=()=>finish(false);$("print").onclick=()=>print();$("csv").onclick=csvDownload;$("retry").onclick=()=>{if(confirm("Làm lại bài từ đầu?")){localStorage.removeItem("ast_current");$("result").classList.add("hidden");$("start").classList.remove("hidden");}};$("home").onclick=()=>{ $("result").classList.add("hidden");$("start").classList.remove("hidden");};$("theme").onclick=()=>{let d=document.documentElement;d.dataset.theme=d.dataset.theme==="dark"?"light":"dark";localStorage.setItem("ast_theme",d.dataset.theme);};
+$("saveConfig").onclick=()=>{try{let k=JSON.parse($("keys").value||"{}");config={keys:k,points:Number($("points").value)||0,duration:Number($("teacherDuration").value)||60};localStorage.setItem("ast_config",JSON.stringify(config));$("duration").value=config.duration;alert("Đã lưu cấu hình trên thiết bị này.");}catch(e){alert("JSON chưa hợp lệ. Vui lòng kiểm tra lại.");}};
+$("exportHistory").onclick=()=>{let h=JSON.parse(localStorage.getItem("ast_history")||"[]");if(!h.length){alert("Chưa có lịch sử.");return;}let cols=Object.keys(h[0]);let csv="\uFEFF"+[cols,...h.map(x=>cols.map(c=>x[c]))].map(row=>row.map(v=>'"'+String(v??"").replaceAll('"','""')+'"').join(",")).join("\r\n");download(csv,"lich-su-toan-7.csv","text/csv;charset=utf-8");};
+$("clearHistory").onclick=()=>{if(confirm("Xóa toàn bộ lịch sử trên thiết bị này?"))localStorage.removeItem("ast_history");};
+loadConfig();if(localStorage.getItem("ast_theme"))document.documentElement.dataset.theme=localStorage.getItem("ast_theme");
+</script></body></html>
